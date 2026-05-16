@@ -3,8 +3,8 @@ import joblib
 import numpy as np  
 
 # Load the trained model and scaler
-model = joblib.load('Cellphone_Price_Prediction_Model.pkl')
-scaler = joblib.load('Cellphone_Price_Scaler.pkl')
+model = joblib.load('Cellphone_price_prediction_model.pkl')
+scaler = joblib.load('Cellphone_price_scaler.pkl')
 
 # Define the Streamlit app title
 title = "Cellphone Price Prediction"
